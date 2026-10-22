@@ -1,0 +1,37 @@
+
+# Unreal Engine - generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE - Visual Studio
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Build outputs
+Build/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and crash reports
+*.log
+crashinfo-*.json
+
+# Unreal autosaves and backups
+*.autosave
+*_BuiltData.uasset
+
+# Optional: local IDE and editor settings
+*.code-workspace
