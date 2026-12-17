@@ -4,6 +4,7 @@ Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
+Scripts/
 
 # IDE - Visual Studio
 .vs/
