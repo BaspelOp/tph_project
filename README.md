@@ -39,7 +39,7 @@
 - [X] U ultra obscurních edge cases se tvářit že neexistují
 
 ### Byrokracie okolo
-- [ ] Design dokument- sepsat cíle
-- [ ] Design dokument- sepsat průběh tvorby
-- [ ] Design dokument- sepsat testování
-- [ ] Design dokument- rozepsat problémy a nějaký závěr
+- [X] Design dokument- sepsat cíle
+- [X] Design dokument- sepsat průběh tvorby
+- [X] Design dokument- sepsat testování
+- [X] Design dokument- rozepsat problémy a nějaký závěr
