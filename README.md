@@ -2,7 +2,7 @@
 
 ### Základní věci
 - [X] Pohyb
-- [ ] Vyladěný pohyb (vhodně zvolená velikost skoku atd atd, už takový ten fine-tuning)
+- [X] Vyladěný pohyb (vhodně zvolená velikost skoku atd atd, už takový ten fine-tuning)
 - [X] Vhodně zvolit kameru
 - [X] Střelba
 - [X] ~Možnost zemřít (pád mimo mapu nebo 0 peněz)~
@@ -10,12 +10,12 @@
 
 ### Svět
 - [X] ~Modulární terény ze kterých lze skládat level~
-- [ ] Alespoň pár aktivních součástí světa- páčka, dveře, pressure plate, posouvání bedny (ne hazardy)
+- [X] Alespoň pár aktivních součástí světa- páčka, dveře, pressure plate, posouvání bedny (ne hazardy)
 - [X] Vytvořený HUB (může být jako mapa nebo to může být menu)
 - [X] Vytvořený 1 level
-- [ ] Vytvořený 2 level
-- [ ] Vytvořený 3 level
-- [ ] Vytvořený 4 level
+- [X] Vytvořený 2 level
+- [X] Vytvořený 3 level
+- [X] Vytvořený 4 level
 
 ### Hazardy
 - [X] ~Vysouvací bodáky~
@@ -35,8 +35,8 @@
 
 ### Testing
 - [X] Základní test "Jde to vůbec dohrát?"
-- [ ] Otestovat edge cases
-- [ ] U ultra obscurních edge cases se tvářit že neexistují
+- [X] Otestovat edge cases
+- [X] U ultra obscurních edge cases se tvářit že neexistují
 
 ### Byrokracie okolo
 - [ ] Design dokument- sepsat cíle
