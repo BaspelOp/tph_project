@@ -25,7 +25,7 @@
 - [X] ~Turreta co staticky jen střílí dopředu, taková střílna~
 - [X] Chytřejší turreta / silnější turreta
 - [X] ~Padající blok~
-- [X] Bomba
+- [ ] Bomba
 - [ ] ...Cokoliv nás napadne
 
 ### Další mechaniky
